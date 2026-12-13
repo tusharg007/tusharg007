@@ -3,12 +3,8 @@
 </p>
 
 <p align="center">
-  <b>Full-Stack, Data & AI Engineer building products, analytics pipelines, and reliable AI systems.</b><br/>
-  B.Tech CSE - Data Science & Analytics @ IIIT Nagpur - 2027<br/>Data Analytics & Engineering - Full-Stack Products - AI / ML & Agent Systems
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=20&duration=2800&pause=900&color=1F6FEB&center=true&vCenter=true&width=850&lines=Turning+data+into+tested+pipelines+and+decision-ready+analytics;Building+full-stack+products%2C+APIs%2C+and+integrations;Engineering+AI+systems+with+evidence%2C+state%2C+and+human+review" alt="Data analytics and engineering, full-stack products, and reliable AI systems"/>
+  <b>Tushar Ghosh | Voice AI, full-stack engineering and data systems</b><br/>
+  IIIT Nagpur, Computer Science and Engineering, 2027
 </p>
 
 <p align="center">
@@ -28,11 +24,24 @@
 
 ---
 
-## About Me
+## Voice AI
 
-I'm **Tushar Ghosh**, pursuing **B.Tech CSE - Data Science & Analytics at IIIT Nagpur**, expected **2027**. I build intelligent agents, reliable AI systems, data pipelines, and agentic full-stack applications.
+I build voice agents and investigate the exact turn where a conversation goes wrong. Two questions shaped my latest projects.
 
-🔭 Currently working as a **Generative AI & Machine Learning Engineer Intern (Remote)** at **MyManah**, architecting multi-agent LLM systems, hybrid RAG pipelines, and automated model evaluation frameworks.
+### [SecondAttempt](https://github.com/tusharg007/SecondAttempt) · What if the courier saves a request but never replies?
+
+Try changing Monday to Tuesday in Hinglish. Mira reads back the new day, waits for approval and checks for a matching receipt after a simulated timeout. I built the delivery simulator and configured a separate Bolna web agent.
+
+- Adding examples to the prompt improved intent matches from **3/5 to 5/5** on the same five multilingual text cases.
+- A SQL audit flagged **all five planted false confirmations**, including one where the receipt arrived too late.
+
+**[Try Mira without a key](https://tusharg007.github.io/SecondAttempt/desk.html)** · [Bolna setup](https://tusharg007.github.io/SecondAttempt/) · [Incident report](https://github.com/tusharg007/SecondAttempt/blob/main/INCIDENT.md) · [Prompt results](https://github.com/tusharg007/SecondAttempt/blob/main/experiment.json) · [SQL](https://github.com/tusharg007/SecondAttempt/blob/main/lab/audit.sql)
+
+### [SifraAI Voice Agent](https://github.com/tusharg007/SifraAI/tree/main/voice-agent) · Why did the assistant miss “no”?
+
+The speech detector required 400 ms of sound. A recorded “no” lasted about 250 ms. Lowering the threshold to 150 ms captured **45/45 replays** of three short answers. I kept a separate 300 ms rule for interruptions during playback.
+
+[Try Sifra](https://sifra-voice-agent.onrender.com) · [Code and measurements](https://github.com/tusharg007/SifraAI/tree/main/voice-agent)
 
 ## 💼 Experience
 
@@ -160,6 +169,7 @@ AI is part of my normal build loop, but I do not treat "the agent says it works"
 
 | Area | Tools and Technologies |
 | --- | --- |
+| Voice AI & evaluation | Bolna, Deepgram, Whisper, ElevenLabs, Groq, prompt comparisons, voice activity detection, transcript analysis |
 | Backend & APIs | Node.js, Express, FastAPI, REST APIs, service boundaries, authentication, sessions, webhooks, billing |
 | Full-stack | React, TypeScript, JavaScript, MongoDB, PostgreSQL, Redis, SQL, SQLAlchemy |
 | Agents & GenAI | LangGraph, LangChain, MCP, RAG, tool calling, structured outputs, HITL, guardrails, provenance, agent evaluation |
