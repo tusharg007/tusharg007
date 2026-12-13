@@ -3,8 +3,12 @@
 </p>
 
 <p align="center">
-  <b>Tushar Ghosh | Voice AI, full-stack engineering and data systems</b><br/>
-  IIIT Nagpur, Computer Science and Engineering, 2027
+  <b>Full-Stack, Data & AI Engineer building products, analytics pipelines, and reliable AI systems.</b><br/>
+  B.Tech CSE - Data Science & Analytics @ IIIT Nagpur - 2027<br/>Data Analytics & Engineering - Full-Stack Products - AI / ML & Agent Systems
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=20&duration=2800&pause=900&color=1F6FEB&center=true&vCenter=true&width=850&lines=Turning+data+into+tested+pipelines+and+decision-ready+analytics;Building+full-stack+products%2C+APIs%2C+and+integrations;Engineering+AI+systems+with+evidence%2C+state%2C+and+human+review" alt="Data analytics and engineering, full-stack products, and reliable AI systems"/>
 </p>
 
 <p align="center">
@@ -24,24 +28,11 @@
 
 ---
 
-## Voice AI
+## About Me
 
-I build voice agents and investigate the exact turn where a conversation goes wrong. Two questions shaped my latest projects.
+I'm **Tushar Ghosh**, pursuing **B.Tech CSE - Data Science & Analytics at IIIT Nagpur**, expected **2027**. I build intelligent agents, reliable AI systems, data pipelines, and agentic full-stack applications.
 
-### [SecondAttempt](https://github.com/tusharg007/SecondAttempt) · What if the courier saves a request but never replies?
-
-Try changing Monday to Tuesday in Hinglish. Mira reads back the new day, waits for approval and checks for a matching receipt after a simulated timeout. I built the delivery simulator and configured a separate Bolna web agent.
-
-- Adding examples to the prompt improved intent matches from **3/5 to 5/5** on the same five multilingual text cases.
-- A SQL audit flagged **all five planted false confirmations**, including one where the receipt arrived too late.
-
-**[Try Mira without a key](https://tusharg007.github.io/SecondAttempt/desk.html)** · [Bolna setup](https://tusharg007.github.io/SecondAttempt/) · [Incident report](https://github.com/tusharg007/SecondAttempt/blob/main/INCIDENT.md) · [Prompt results](https://github.com/tusharg007/SecondAttempt/blob/main/experiment.json) · [SQL](https://github.com/tusharg007/SecondAttempt/blob/main/lab/audit.sql)
-
-### [SifraAI Voice Agent](https://github.com/tusharg007/SifraAI/tree/main/voice-agent) · Why did the assistant miss “no”?
-
-The speech detector required 400 ms of sound. A recorded “no” lasted about 250 ms. Lowering the threshold to 150 ms captured **45/45 replays** of three short answers. I kept a separate 300 ms rule for interruptions during playback.
-
-[Try Sifra](https://sifra-voice-agent.onrender.com) · [Code and measurements](https://github.com/tusharg007/SifraAI/tree/main/voice-agent)
+🔭 Currently working as a **Generative AI & Machine Learning Engineer Intern (Remote)** at **MyManah**, architecting multi-agent LLM systems, hybrid RAG pipelines, and automated model evaluation frameworks.
 
 ## 💼 Experience
 
@@ -144,12 +135,14 @@ Event-driven systems that connect business triggers to evidence collection, agen
 
 ## Fine-Tuning, Vision & Speech
 
-Hands-on work in parameter-efficient vision-language fine-tuning, computer vision for document extraction, and pretrained speech-model integration.
+Hands-on work in parameter-efficient vision-language fine-tuning, computer vision for document extraction, speech annotation and multilingual voice agents.
 
 | Project | Engineering work & evidence | Tech |
 | --- | --- | --- |
 | [ReceiptOps / ReceiptKIE-VLM - Vision-Language Fine-Tuning](https://github.com/tusharg007/receipt-kie-vlm) | Fine-tuned Qwen3-VL-2B with NF4 QLoRA on a Tesla T4 for receipt-image-to-JSON extraction. The audited 239-image retrospective comparison reports **92.2% macro field exact match**, **73.6% complete-record exact match**, and **100% strict JSON validity**. Includes merchant-disjoint validation, content-duplicate audits, saved predictions and base-versus-adapter comparisons. [Results](https://github.com/tusharg007/receipt-kie-vlm/blob/main/QWEN3_VL_RESULTS.md) / [Training protocol](https://github.com/tusharg007/receipt-kie-vlm/blob/main/KAGGLE_TRAINING.md). | PyTorch, Transformers, PEFT/QLoRA, bitsandbytes, Qwen3-VL, FastAPI |
 | [SpeakerScan - Speech Annotation & Audio ML](https://github.com/tusharg007/speakerscan) | Combines pyannote speaker diarization, wav2vec2 speech-emotion classification and Whisper language identification into per-segment annotations. Built Streamlit/Plotly and batch CLI workflows with cached models, inference locks, reusable WAV/RTTM checkpoints, atomic JSON/RTTM writes and CSV manifests. Demonstrates speech-model integration and annotation infrastructure, not training a speech model. | Python, PyTorch, pyannote, wav2vec2, Whisper, Streamlit, FFmpeg |
+| [SecondAttempt](https://github.com/tusharg007/SecondAttempt) | Built a Hindi, English and Hinglish delivery simulator and a separate Bolna web call setup. SQL flagged all five planted false confirmations. [Demo](https://tusharg007.github.io/SecondAttempt/) · [Incident report](https://github.com/tusharg007/SecondAttempt/blob/main/INCIDENT.md) · [Prompt tests](https://github.com/tusharg007/SecondAttempt/blob/main/experiment.json) | Node.js, SQLite, Groq, Deepgram, Bolna |
+| [SifraAI Voice Agent](https://github.com/tusharg007/SifraAI/tree/main/voice-agent) | Built a browser agent for navigation and form filling. Reducing the speech threshold from 400 to 150 ms restored detection across 45 replays of three short answers. [Voice demo](https://sifra-voice-agent.onrender.com) | Python, Whisper, ElevenLabs, Groq |
 
 **Evidence boundaries:** ReceiptOps results are retrospective, not a fresh-domain benchmark; the latest Qwen adapter runs through its verified CLI, while the API still serves legacy SmolVLM V2. SpeakerScan uses pretrained models; no validated emotion-accuracy claim is made.
 
@@ -169,7 +162,6 @@ AI is part of my normal build loop, but I do not treat "the agent says it works"
 
 | Area | Tools and Technologies |
 | --- | --- |
-| Voice AI & evaluation | Bolna, Deepgram, Whisper, ElevenLabs, Groq, prompt comparisons, voice activity detection, transcript analysis |
 | Backend & APIs | Node.js, Express, FastAPI, REST APIs, service boundaries, authentication, sessions, webhooks, billing |
 | Full-stack | React, TypeScript, JavaScript, MongoDB, PostgreSQL, Redis, SQL, SQLAlchemy |
 | Agents & GenAI | LangGraph, LangChain, MCP, RAG, tool calling, structured outputs, HITL, guardrails, provenance, agent evaluation |
